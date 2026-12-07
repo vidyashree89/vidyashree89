@@ -1,9 +1,9 @@
 - 👋 Hi, I’m @vidyashree89
-- 👀 I’m interested in DATA SCIENCE AND MACHINE LEARNING
-- 🌱 I’m currently learning Machine learning algorithms
-- 💞️ I’m looking to collaborate on data science and ML projects
+- 👀 I’m interested in PYTHON FULL STACK WITH GENAI
+- 🌱 I’m currently learning AI AGENTS
+- 💞️ I’m looking to collaborate on GENAI and AGENTIC AI  projects
 - 📫 How to reach me through my gmail -vidyagoudamg@gmail.com
-- 😄 Pronouns: ...
+- 😄 Pronouns: she/her
 - ⚡ Fun fact: ...
 
 <!---
